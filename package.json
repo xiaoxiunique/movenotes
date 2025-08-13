@@ -4,10 +4,12 @@
   "module": "index.ts",
   "type": "module",
   "workspaces": [
-    "packages/a",
-    "packages/b"
+    "packages/*",
+    "apps/*"
   ],
   "scripts": {
-    "clean": "rm -rf node_modules packages/a/node_modules packages/b/node_modules bun.lockb packages/a/bun.lockb packages/b/bun.lockb"
+    "clean": "rm -rf node_modules packages/*/node_modules apps/*/node_modules bun.lockb packages/*/bun.lockb apps/*/bun.lockb",
+    "build": "npm run build --workspaces",
+    "dev:server": "npm run dev --workspace=@movenotes/server"
   }
 }

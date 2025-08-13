@@ -1,0 +1,19 @@
+{
+  "name": "@movenotes/db",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@unilab/urpc-core": "^0.0.7",
+    "postgres": "^3.4.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^20.11.17"
+  }
+}
